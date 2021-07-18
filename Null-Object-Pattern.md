@@ -24,3 +24,7 @@ Ci basterà quindi creare una classe con gli stessi metodi e variabili di istanz
 ---
 Questo esempio è stato fatto in **JavaScript** per semplicità, essendo un linguaggio non tipizzato.
 In **Java** il meccanismo è molto simile.
+
+
+
+[`Source`](https://www.youtube.com/watch?v=D4Dja5WSZoA)
