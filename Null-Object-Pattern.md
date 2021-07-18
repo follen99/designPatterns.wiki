@@ -12,3 +12,8 @@ Quando dovremmo ritornare un oggetto **null**, al suo posto ritorniamo un oggett
 Questo oggetto sarà un oggetto di **default**, quindi avente tutti valori **preimpostati**.
 
 In questo modo, invece di **controllare** se un oggetto ritornato è **null** oppure no, il client può semplicemente trattare l'oggetto ritornato come l'oggetto **atteso**, senza effettuare **controlli**.
+
+---
+### Possibile applicazione
+Un'applicazione pratica del pattern null object potrebbe essere applicata al sistema [CARE](https://github.com/AccaEmme/CARE):
+Nell'autenticazione infatti, invece di ritornare un'eccezione quando l'username risulta essere null (quindi non autenticato), potremmo utilizzare il pattern per far visualizzare all'utente non registrato una pagina specifica, autenticandolo quindi come **Guest**.
