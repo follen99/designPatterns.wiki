@@ -17,3 +17,10 @@ In questo modo, invece di **controllare** se un oggetto ritornato è **null** op
 ### Possibile applicazione
 Un'applicazione pratica del pattern null object potrebbe essere applicata al sistema [CARE](https://github.com/AccaEmme/CARE):
 Nell'autenticazione infatti, invece di ritornare un'eccezione quando l'username risulta essere null (quindi non autenticato), potremmo utilizzare il pattern per far visualizzare all'utente non registrato una pagina specifica, autenticandolo quindi come **Guest**.
+
+![user](https://i.imgur.com/CodhW0W.png)
+Ci basterà quindi creare una classe con gli stessi metodi e variabili di istanza della classe iniziale, ed **inizializzarla** con valori di **default**
+
+---
+Questo esempio è stato fatto in **JavaScript** per semplicità, essendo un linguaggio non tipizzato.
+In **Java** il meccanismo è molto simile.
